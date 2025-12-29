@@ -1,0 +1,405 @@
+/* --- 1. RESET E VARIÁVEIS --- */
+:root {
+    --primary-color: #25d366; /* Verde WhatsApp */
+    --primary-dark: #128c7e;
+    --secondary-color: #1e1e24; /* Fundo Escuro */
+    --text-color: #333;
+    --light-bg: #f8f9fa;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: var(--text-color);
+    padding-top: 70px; /* Compensa a navbar fixa */
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; }
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- 2. NAVBAR E LOGO --- */
+.navbar {
+    background: var(--secondary-color);
+    height: 70px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+/* Nova Logo Estilizada */
+.logo-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+}
+
+.logo-text {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--white);
+    line-height: 1.1;
+    display: flex;
+    flex-direction: column;
+}
+
+.havai-script {
+    font-family: 'Pacifico', cursive;
+    font-weight: 400;
+    color: var(--primary-color);
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-link {
+    color: var(--white);
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover { color: var(--primary-color); }
+
+.btn-destaque {
+    background-color: var(--primary-color);
+    padding: 10px 20px;
+    border-radius: 50px;
+    color: var(--white);
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: 0.3s;
+    box-shadow: 0 4px 6px rgba(37, 211, 102, 0.3);
+}
+
+.btn-destaque:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* --- 3. HERO SECTION (Topo) --- */
+.hero {
+    /* Fundo escuro com gradiente sobre a imagem */
+    background: linear-gradient(135deg, rgba(12, 22, 45, 0.95) 0%, rgba(12, 22, 45, 0.7) 100%), url('https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    min-height: 90vh; /* Altura quase total da tela */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    padding: 0 20px;
+}
+
+.hero-content {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px); /* Efeito vidro */
+    -webkit-backdrop-filter: blur(10px);
+    padding: 3rem;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    max-width: 800px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #e0e0e0;
+    margin-bottom: 2rem;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 15px 35px;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    transform: scale(1.05);
+}
+
+/* --- 4. NÚMEROS (Faixa Verde) --- */
+.numeros-section {
+    background: var(--primary-color);
+    padding: 40px 0;
+    color: var(--white);
+    margin-top: -5px; /* Cola no hero */
+}
+
+.numeros-grid {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    text-align: center;
+}
+
+.numero-item .count {
+    font-size: 2.5rem;
+    font-weight: 800;
+    display: block;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+.numero-item p {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.9;
+}
+
+/* --- 5. MARCAS --- */
+.marcas-section {
+    background-color: #fff;
+    padding: 50px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.marcas-titulo {
+    text-align: center;
+    color: #999;
+    margin-bottom: 30px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.marcas-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.marca-logo {
+    height: 60px;
+    width: auto;
+    filter: grayscale(100%);
+    opacity: 0.5;
+    transition: all 0.4s ease;
+}
+
+.marca-logo:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+/* --- 6. SERVIÇOS (Cards) --- */
+.section { padding: 5rem 0; }
+.bg-light { background-color: var(--light-bg); }
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3.5rem;
+    font-size: 2.2rem;
+    color: var(--secondary-color);
+    font-weight: 700;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2.5rem;
+}
+
+.card {
+    background: var(--white);
+    padding: 3rem 2rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: all 0.4s ease;
+    border-bottom: 4px solid transparent;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-bottom-color: var(--primary-color);
+    box-shadow: 0 20px 40px rgba(37, 211, 102, 0.15);
+}
+
+.card-icon {
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    background: #e9fdf0;
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin: 0 auto 1.5rem auto;
+    display: inline-block;
+}
+
+.card h3 { margin-bottom: 1rem; color: var(--secondary-color); }
+.card p { color: #666; font-size: 0.95rem; }
+
+/* --- 7. GALERIA --- */
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.galeria-item {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.galeria-item:hover { transform: translateY(-5px); }
+
+.img-container {
+    height: 220px;
+    overflow: hidden;
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.galeria-item:hover .img-container img { transform: scale(1.1); }
+
+.galeria-info { padding: 20px; text-align: center; }
+.galeria-info h4 { color: var(--secondary-color); margin-bottom: 5px; }
+.galeria-info p { font-size: 0.9rem; color: #777; }
+
+/* --- 8. CONTATO E FOOTER --- */
+.contact-section {
+    background: var(--secondary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 6rem 0;
+}
+
+.big-btn { font-size: 1.2rem; padding: 15px 40px; border-radius: 50px; }
+
+footer {
+    background: #111;
+    color: #666;
+    text-align: center;
+    padding: 2rem 0;
+    font-size: 0.9rem;
+}
+
+/* WhatsApp Flutuante com Animação */
+@keyframes pulse {
+    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+    70% { transform: scale(1.1); box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+.float-wa {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 60px;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 2000;
+    animation: pulse 2s infinite;
+}
+
+.float-wa:hover { animation: none; transform: scale(1.1); background-color: var(--primary-dark); }
+
+/* --- 9. MOBILE / RESPONSIVO --- */
+.menu-toggle { display: none; cursor: pointer; }
+.bar { display: block; width: 25px; height: 3px; background-color: var(--white); margin: 5px auto; transition: 0.3s; }
+
+@media (max-width: 768px) {
+    /* Menu Hamburguer */
+    .menu-toggle { display: block; }
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        gap: 0;
+        flex-direction: column;
+        background-color: var(--secondary-color);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        padding: 20px 0;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    }
+    .nav-menu.active { left: 0; }
+    .nav-menu li { margin: 15px 0; width: 100%; }
+    
+    /* Ajustes Gerais */
+    .hero { padding: 0 15px; background-position: 70% center; }
+    .hero h1 { font-size: 2rem; }
+    .hero-content { padding: 2rem 1.5rem; }
+    
+    .numeros-grid { gap: 20px; }
+    .numero-item { width: 45%; } /* Ficam 2 por linha no mobile */
+    .marcas-grid { gap: 30px; }
+    .marca-logo { height: 40px; }
+    
+    .btn-primary { width: 100%; text-align: center; }
+}
